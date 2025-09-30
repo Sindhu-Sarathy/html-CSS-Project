@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>User Registration</title>
+</head>
+<body>
+    <Fieldset><Legend><h3>User Registration</h3> </Legend>
+    <form>
+        <label>First Name :</label>
+        <input type="text" placeholder="Enter First Name" name="firtName" required>
+           </br>
+        <label>Last Name :</label>
+        <input type="text" placeholder="Enter Last Name" name="lastName" required>
+    </br>
+        <label>Date Of Birth</label>
+        <input type="date" name="dateOfBirth" required>
+           </br>
+         <label>Email :</label>
+        <input type="email" placeholder="Enter Email" name="eMail" required>
+           </br>
+        <label>Gender :</label>
+        <input type="radio" name="female">Female
+        <input type="radio" name="male">Male
+           </br>
+        <label>Mobile Number :</label>
+        <input type="tel" name="mobileNumber" placeholder="Enter Mobile Number">
+        </br>
+        <label>Which course do you want to apply to?</label>
+        <select name="course" id="typOfCourse">
+           <option value="0">-- Select Course --</option> 
+           <option value="1">Java</option>
+           <option value="2">Dot Net</option>
+           <option value="3">Python</option>
+           <option value="4">AI</option>
+        </select>
+    </br>
+    <button type="submit">Register</button>
+
+    </form>
+    </Fieldset>
+</body>
+</html>
