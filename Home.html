@@ -4,11 +4,48 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>HTML-CSS Project</title>
+    <style>
+        body{
+            font-family: Georgia, 'Times New Roman', Times, serif;
+        }
+        .header{
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            padding: 10px 20px;
+        }
+
+    
+        .nav-links{
+            display: flex;
+            gap: 20px;
+
+        }
+        .nav-links a {
+            text-decoration: none;
+            color: #333;
+            font-weight: bold;
+        }
+
+        .footer{
+            text-align: center;
+            padding: 20px;
+            color: #333;
+        }
+    </style>
 </head>
 <body>
-    <a href="https://www.lexicon.se" target="_blank">
+<header class="header">
+      <a href="https://www.lexicon.se" target="_blank">
    <img src="Images/lexicon.png" alt="lexiconLogo" width="200" >
    </a>
+   <nav class="nav-links">
+    <a href="#">Login</a>
+    <a href="User_Registration.html">Register</a>
+    <a href="User_Details.html">User Details</a>
+   </nav>
+</header>
+  <hr>
    <h2>Welcome to LEXICON</h2>
    <h3>The Full Stack Development Course</h3>
    <h4>Labor Market Training</h4>
@@ -25,6 +62,8 @@
     <li>Python</li>
     <li>AI</li>
    </ul>
-   
+   <footer class="footer">
+    Copyright &copy;2025 Lexicon
+   </footer>
 </body>
 </html>

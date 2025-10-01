@@ -4,8 +4,20 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>User Details</title>
+    <link rel="stylesheet" href="style.css">
 </head>
 <body>
+    <header class="header">
+      <a href="https://www.lexicon.se" target="_blank">
+   <img src="Images/lexicon.png" alt="lexiconLogo" width="200" >
+   </a>
+   <nav class="nav-links">
+    <a href="Home.html">Home</a>
+    <a href="#">Login</a>
+     <a href="User_Registration.html">Register</a>
+   </nav>
+</header>
+<hr>
     <h3>User Details</h3>
     <table>
        <thead>
@@ -29,8 +41,8 @@
             <td>012345678</td><td>Female</td>
             <td>Java</td>
             <td>
-                <button type="submit">Edit</button>
-                <button type="submit">Delete</button>
+                <button type="submit" class="btn editBtn">Edit</button>
+                <button type="submit" class="btn DlteBtn">Delete</button>
             </td>
         </tr>
          <tr>
@@ -41,8 +53,8 @@
             <td>012345678</td><td>Female</td>
             <td>Dot Net</td>
             <td>
-                <button type="submit">Edit</button>
-                <button type="submit">Delete</button>
+                <button type="submit" class="btn editBtn">Edit</button>
+                <button type="submit" class="btn DlteBtn">Delete</button>
             </td>
         </tr>
     </table>

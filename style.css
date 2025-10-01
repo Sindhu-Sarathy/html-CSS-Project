@@ -1,0 +1,82 @@
+body{
+        font-family:Verdana, Geneva, Tahoma, sans-serif;
+       
+    }
+    
+.header{
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        padding: 10px 20px;
+    }
+
+    
+.nav-links{
+        display: flex;
+        gap: 20px;
+
+    }
+
+.nav-links a {
+        text-decoration: none;
+        color: #333;
+        font-weight: bold;
+    }
+
+.footer{
+        text-align: center;
+        padding: 20px;
+        color: #333;
+    }
+
+table {
+  font-family: Arial, Helvetica, sans-serif;
+  border-collapse: collapse;
+  width: 100%;
+}
+
+td, th {
+  border: 1px solid #ddd;
+  padding: 8px;
+}
+
+tr:nth-child(even){background-color: #f2f2f2;}
+
+tr:hover {background-color: #ddd;}
+
+th {
+  padding-top: 12px;
+  padding-bottom: 12px;
+  text-align: left;
+  background-color: #aa2504;
+  color: white;
+}
+
+  .btn {
+      padding: 6px 14px;
+      border: none;
+      border-radius: 6px;
+      cursor: pointer;
+      font-size: 14px;
+      font-weight: 500;
+      transition: 0.3s;
+    }
+
+    .editBtn {
+      background-color: #28a745;
+      color: #fff;
+    }
+    .editBtn:hover {
+      background-color: #218838;
+    }
+
+    .DlteBtn {
+      background-color: #dc3545;
+      color: #fff;
+    }
+    .DlteBtn:hover {
+      background-color: #c82333;
+    }
+
+
+

@@ -4,41 +4,110 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>User Registration</title>
+   <link rel="stylesheet" href="style.css">
 </head>
+<style>
+    .container {
+      background: #fff;
+      padding: 50px;
+      border-radius: 12px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+      width: 500px; 
+      max-width: 90%; 
+      margin: 0 auto;
+       display: flex;
+ 
+    }
+
+    form label{
+        display: inline-block;
+        font-weight: bold;
+    }
+    form input, form select {
+      width: 100%;
+      padding: 12px;
+      margin: 10px 0;
+      border: 1px solid #ccc;
+      border-radius: 8px;
+      outline: none;
+      transition: border 0.3s;
+    }
+
+    form input:focus, form select:focus {
+      border-color: #007bff;
+      outline: none;
+    }
+
+    form button {
+      margin-top: 20px;
+      width: 50%;
+      padding: 12px;
+      background: #007bff;
+      color: white;
+      border: none;
+      border-radius: 6px;
+      font-size: 14px;
+      cursor: pointer;
+      transition: background 0.3s;
+    }
+    .container .radio-group {
+      margin: 12px 0;
+    }
+
+    .container .radio-group label {
+      margin-right: 15px;
+      font-size: 14px;
+      color: #444;
+    }
+</style>
 <body>
-    <Fieldset><Legend><h3>User Registration</h3> </Legend>
+    <header class="header">
+      <a href="https://www.lexicon.se" target="_blank">
+   <img src="Images/lexicon.png" alt="lexiconLogo" width="200" >
+   </a>
+   <nav class="nav-links">
+    <a href="Home.html">Home</a>
+    <a href="#">Login</a>
+     <a href="User_Details.html">User Details</a>
+   </nav>
+</header>
+<hr>
+    <h3>User Registration Form</h3>
+    <div class="container">
     <form>
         <label>First Name :</label>
         <input type="text" placeholder="Enter First Name" name="firtName" required>
-           </br>
+           
         <label>Last Name :</label>
         <input type="text" placeholder="Enter Last Name" name="lastName" required>
-    </br>
+   
         <label>Date Of Birth</label>
         <input type="date" name="dateOfBirth" required>
-           </br>
+           
          <label>Email :</label>
         <input type="email" placeholder="Enter Email" name="eMail" required>
-           </br>
-        <label>Gender :</label>
-        <input type="radio" name="female">Female
-        <input type="radio" name="male">Male
-           </br>
+        
+        <div class="radio-group">
+        <label><input type="radio" name="gender" value="female">Female</label> 
+        <label><input type="radio" name="gender" value="male">Male</label> 
+        <label><input type="radio" name="gender" value="other">Other</label> 
+
+          </div> 
+
         <label>Mobile Number :</label>
-        <input type="tel" name="mobileNumber" placeholder="Enter Mobile Number">
-        </br>
+        <input type="tel" name="mobileNumber" placeholder="Enter Mobile Number" required>
+       
         <label>Which course do you want to apply to?</label>
         <select name="course" id="typOfCourse">
-           <option value="0">-- Select Course --</option> 
            <option value="1">Java</option>
            <option value="2">Dot Net</option>
            <option value="3">Python</option>
            <option value="4">AI</option>
         </select>
-    </br>
+    
     <button type="submit">Register</button>
 
     </form>
-    </Fieldset>
+  </div>
 </body>
 </html>
